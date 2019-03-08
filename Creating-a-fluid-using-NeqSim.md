@@ -5,6 +5,7 @@ A fluid is created using a constructor specifying the Equation of State to be us
 Components are added to the fluid using the addComponent method, eg.:
 
 > testSystem.addComponent("nitrogen", 0.616);
+
 > testSystem.addComponent("water", 0.616);
 
 
