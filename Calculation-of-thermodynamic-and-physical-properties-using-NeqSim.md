@@ -4,7 +4,7 @@ To calculate thermodynamic properties of a fluid, the init() method needs to be 
 
 > fluid.init(3);
 
-The number in the method depends on the type of property that should be calculated. 1 - density and fugacity, 2- all properties from 1. + temperature and pressure derivatives + enthalpy, entropy, etc.  3. Compoisition derivatives of thermodynamic properties.
+The number in the method depends on the type of property that should be calculated. 1 - density and fugacity, 2- all properties from 1. + temperature and pressure derivatives + enthalpy, entropy, etc.  3. Composition derivatives of thermodynamic properties (eg. composition derivatives of fugacity coefficients)
 
 To calculate transport properties use the method:
 
