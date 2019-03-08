@@ -20,35 +20,13 @@ NeqSim is built upon six base modules:
 6. Parameter Fitting Routines
 7. Process simulation routines
 
-
-File System and examples:
-neqsim/: main library with all modules 
-
+NeqSim is organized in modules. Some of the basic modules are:
 neqsim/thermo/: Main path for thermodynamic routines
-neqsim/thermo/util/examples/: examples of use of Thermodynamic Models and Routines
-
 neqsim/thermodynamicOperation: Main path for flash routines (TPflash, phase envelopes, etc.)
-neqsim/thermodynamicOperation/util/example/: examples of use of thermodynamic operations (eg. flash calculations etc.)
-
 neqsim/physicalProperties: Main path for Physical Property methods
-neqsim/physicalProperties/util/examples/: Examples of use of physical properties calculations
-
 neqsim/physicalProperties: Main path for Physical Property methods
-neqsim/physicalProperties/util/examples/: Examples of use of physical properties calculations
-
 neqsim/processSimulation: Main path for Process Simulation Calculations
-neqsim/processSimulation/util/examples/: Examples of use of Process Simulation calculations
 
-changelog.txt : History of what changed between each version.
-license.txt: license document
-
-
-Third party open source projects used by NeqSim
-EJML - for liner algebra calculations (http://ejml.org)
-JAMA - for linear algebra calculations (https://math.nist.gov/javanumerics/jama/)
-Commons Math - for various mathematical operations (http://commons.apache.org/proper/commons-math/)
-JFreeChart - for displaying charts (http://www.jfree.org/jfreechart/)
-Ucanaccess - for working with the local MSAccess database (http://ucanaccess.sourceforge.net/site.html)
 
 How to build NeqSim from source code
 NeqSim can be built using the Maven build system (https://maven.apache.org/). All NeqSim build dependencies are given in the pom.xml file.
