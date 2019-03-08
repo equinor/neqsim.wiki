@@ -1,5 +1,15 @@
 Examples of reading thermodynamic and physical properties can be seen in [the example](https://github.com/equinor/neqsimsource/blob/master/src/main/java/neqsim/thermo/util/example/TestFlash.java).
 
+To calculate thermodynamic properties of a fluid, the init() method needs to be called first:
+
+> fluid.init(3);
+
+The number in the method depends on the type of property that should be calculated. 1 - density and fugacity, 2- all properties from 1. + temperature and pressure derivatives + enthalpy, entropy, etc.  3. Compoisition derivatives of thermodynamic properties.
+
+To calculate transport properties use the method:
+
+> fluid.initPhysicalProperties();
+
 Reading fluid properties (sum of all phases):
 
 > fluid.getNumberOfPhases(); // Mix Number of Phases
