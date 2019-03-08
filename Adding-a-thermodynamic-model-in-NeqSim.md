@@ -1,6 +1,6 @@
 A thermodynamc model is added to NeqSim by adding three classes:
 
-1. A system class implementing the SystemInterface interface
+1. A system class implementing the SystemInterface
 2. A phase class implementing the PhaseInterface
 3. A component class implementing the ComponentInterface.
 
