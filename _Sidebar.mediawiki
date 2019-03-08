@@ -1,4 +1,4 @@
-1. Getting started with NeqSim and Github
+1. Getting started with NeqSim and Github [Editing Getting started with NeqSim and Github]
 2. Example of setting up a fluid and running simple flash calculations
 3. Creating a fluid using NeqSim
 4. Flash calculations and phase envelope calculations using NeqSim
