@@ -1,1 +1,1 @@
-Flash calculations and phase envelope calculations using NeqSim
+All thermodynamic operations are access via the [ThermodynamicOperations](https://github.com/equinor/neqsimsource/blob/master/src/main/java/neqsim/thermodynamicOperations/ThermodynamicOperations.java) class.
