@@ -18,3 +18,31 @@ Reading fluid properties (sum of all phases):
 >fluid.getCv("J/molK");// Mix Heat Capacity-Cv [J/molK]
 >fluid.Cp()/fluid.getCv();// Mix Kappa (Cp/Cv)
 >fluid.getKappa();// Mix Kappa (Cp/Cv)
+
+
+
+Reading phase properies:
+> fluid.getMoleFraction(phaseNumber) * 100; // Phase Mole Percent
+>fluid.getWtFraction(phaseNumber) * 100; // Phase Weight Percent
+>1.0 / fluid.getPhase(phaseNumber).getDensity("mol/m3"); // Phase Molar Volume [m3/mol]
+>fluid.getCorrectedVolumeFraction(phaseNumber) * 100;// Phase Volume Percent
+>fluid.getPhase(phaseNumber).getDensity("kg/m3"); // Phase Density [kg/m3]
+>fluid.getPhase(phaseNumber).getZ(); // Phase Z Factor
+>fluid.getPhase(phaseNumber).getMolarMass() * 1000; // Phase Molecular Weight [g/mol]
+>fluidProperties[t][k++] = fluid.getPhase(phaseNumber).getEnthalpy() / >fluid.getPhase(phaseNumber).getNumberOfMolesInPhase(); // Phase Enthalpy [J/mol]
+>fluid.getPhase(phaseNumber).getEnthalpy("J/mol"); // Phase Enthalpy [J/mol]
+>fluid.getPhase(phaseNumber).getEntropy() / fluid.getPhase(phaseNumber).getNumberOfMolesInPhase(); // Phase Entropy >[J/molK]
+>fluid.getPhase(phaseNumber).getEntropy("J/molK"); // Phase Entropy [J/molK]
+>fluid.getPhase(phaseNumber).getCp() / fluid.getPhase(phaseNumber).getNumberOfMolesInPhase(); // Phase Heat Capacity-Cp >[J/molK]
+>fluid.getPhase(phaseNumber).getCp("J/molK"); // Phase Heat Capacity-Cp [J/molK]
+>fluid.getPhase(phaseNumber).getCv() / fluid.getPhase(phaseNumber).getNumberOfMolesInPhase(); // Phase Heat Capacity-Cv >[J/molK]
+>fluid.getPhase(phaseNumber).getCv("J/molK"); // Phase Heat Capacity-Cv [J/molK]
+>fluid.getPhase(phaseNumber).getCp() / fluid.getPhase(phaseNumber).getCv(); // Phase Kappa (Cp/Cv)
+>fluid.getPhase(phaseNumber).getKappa(); // Phase Kappa (Cp/Cv)
+>fluid.getPhase(phaseNumber).getJouleThomsonCoefficient() / 1e5; // Phase JT Coefficient [K/Pa]
+>fluid.getPhase(phaseNumber).getSoundSpeed(); // Phase Velocity of Sound [m/s]
+>fluid.getPhase(phaseNumber).getPhysicalProperties().getViscosity();// Phase Viscosity [Pa s]
+>fluid.getPhase(phaseNumber).getViscosity("kg/msec");// Phase Viscosity [Pa s] or [kg/msec]
+>fluid.getPhase(phaseNumber).getPhysicalProperties().getConductivity(); // Phase Thermal Conductivity [W/mK]
+>fluid.getPhase(phaseNumber).getConductivity("W/mK"); // Phase Thermal Conductivity [W/mK]
+
