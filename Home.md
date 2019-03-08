@@ -21,11 +21,5 @@ NeqSim is built upon a number of modules. Examples of these modules are:
 6. Statistics/parameter fitting routines
 7. Process simulation routines
 
-NeqSim is organized in modules. Some of the basic modules are:
-neqsim/thermo/: Main path for thermodynamic routines
-neqsim/thermodynamicOperation: Main path for flash routines (TPflash, phase envelopes, etc.)
-neqsim/physicalProperties: Main path for Physical Property methods
-neqsim/physicalProperties: Main path for Physical Property methods
-neqsim/processSimulation: Main path for Process Simulation Calculations
 
 
