@@ -6,6 +6,8 @@ An oil fraction is added using:
 
 Where the parameters are name, moles, molar mass (kg/mol), density (gr/cm^3)
 
+The oil can be characterized by calling:
+
 > testSystem.getCharacterization().characterisePlusFraction();
 
 
