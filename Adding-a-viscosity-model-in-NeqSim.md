@@ -1,1 +1,1 @@
-Adding a viscosity model in NeqSim
+A simple liquid viscosity model is implemented in [this class](https://github.com/equinor/neqsimsource/blob/master/src/main/java/neqsim/physicalProperties/physicalPropertyMethods/liquidPhysicalProperties/viscosity/Viscosity.java).
