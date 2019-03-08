@@ -11,4 +11,8 @@ A TP flash calculation is run by calling the TPflash method:
 
 > testOps.TPflash();
 
+The results of the calculations can be seen by calling:
+
+> testSystem.display();
+
 
