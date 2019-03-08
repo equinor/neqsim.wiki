@@ -21,7 +21,7 @@ Reading fluid properties (sum of all phases):
 
 
 
-Reading phase properies:
+Reading phase properties:
 > fluid.getMoleFraction(phaseNumber) * 100; // Phase Mole Percent
 >fluid.getWtFraction(phaseNumber) * 100; // Phase Weight Percent
 >1.0 / fluid.getPhase(phaseNumber).getDensity("mol/m3"); // Phase Molar Volume [m3/mol]
