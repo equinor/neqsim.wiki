@@ -1,1 +1,1 @@
-Welcome to the neqsimsource wiki!
+NeqSim (Non-Equilibrium Simulator) is a Java library for estimation of fluid behavior and process design for oil and gas production.
