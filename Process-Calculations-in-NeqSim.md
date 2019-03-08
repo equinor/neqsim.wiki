@@ -9,3 +9,16 @@ A separartor is added using the following method
 > Separator separator = new Separator("Separator 1", stream_1);
 
 More unit operations can be seen in the [process equipment package](https://github.com/equinor/neqsimsource/tree/master/src/main/java/neqsim/processSimulation/processEquipment).
+
+To run a process simulation, all uit operations are added to a process operations object
+
+> neqsim.processSimulation.processSystem.ProcessSystem operations = new neqsim.processSimulation.processSystem.ProcessSystem();
+> operations.add(stream_1);
+
+FInlly to run the calculations we call:
+
+> operations.run();
+
+to display the results we call:
+
+> operations.displayResult();
