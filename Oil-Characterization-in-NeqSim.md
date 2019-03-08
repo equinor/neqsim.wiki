@@ -1,4 +1,4 @@
-An examples is given in [the file](https://github.com/equinor/neqsimsource/blob/master/src/main/java/neqsim/thermo/util/example/TestCharacterizationCondensate.java).
+An example of an oil characterization calculation is given in [the file](https://github.com/equinor/neqsimsource/blob/master/src/main/java/neqsim/thermo/util/example/TestCharacterizationCondensate.java).
 
 An oil fraction is added using:
 
