@@ -6,8 +6,7 @@ Components are added to the fluid using the addComponent method, eg.:
 
 > testSystem.addComponent("nitrogen", 0.616);
 
-> testSystem.addComponent("water", 0.616);
-
+Examples of components in the embedded database are; methane, CO2, nitrogen, ethane, propane, i-butane, n.butane, water, methanol, etc.
 
 The mixing rule is set using:
 
