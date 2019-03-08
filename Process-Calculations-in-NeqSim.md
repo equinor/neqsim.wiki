@@ -15,7 +15,7 @@ To run a process simulation, all uit operations are added to a process operation
 > neqsim.processSimulation.processSystem.ProcessSystem operations = new neqsim.processSimulation.processSystem.ProcessSystem();
 > operations.add(stream_1);
 
-FInlly to run the calculations we call:
+Finally to run the calculations we call:
 
 > operations.run();
 
