@@ -1,4 +1,4 @@
-NeqSim (Non-Equilibrium Simulator) is a Java library for estimation of fluid behavior and process design for oil and gas production. A PhD thesis descirbing the fundamental theory including the object structure of NeqSim is available in a PhD thesis [a PhD thesis](https://brage.bibsys.no/xmlui/handle/11250/231326).
+NeqSim (Non-Equilibrium Simulator) is a Java library for estimation of fluid behavior and process design for oil and gas production. A PhD thesis descirbing the fundamental theory including the object structure of NeqSim is available in [a PhD thesis](https://brage.bibsys.no/xmlui/handle/11250/231326).
 
 This Wiki describes the steps needed to get familiar working with NeqSim in the Java programming language. Use the right menu to navigate in the documentation.
 
