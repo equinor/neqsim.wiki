@@ -17,7 +17,7 @@ NeqSim is built upon six base modules:
 3. Fluid Mechanic Routines
 4. Unit Operations
 5. Chemical Reactions Routines
-6. Parameter Fitting Routines
+6. Statistics/parameter fitting routines
 7. Process simulation routines
 
 NeqSim is organized in modules. Some of the basic modules are:
