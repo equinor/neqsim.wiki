@@ -17,4 +17,4 @@ The mixing rule is set using:
 
 testSystem.setMixingRule("classic");
 
-Classic means using temperature independent kij interaction parameters.
+Classic means using temperature independent kij interaction parameters. By setting the mixing rule to "no" - all kij are set to zero.
