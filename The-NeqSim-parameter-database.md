@@ -6,7 +6,7 @@ The user can create a new and change the database used by NeqSim in two steps:
 
 1. Create a new paramter database using the SQL script, 
 
-2.Modifying the connection string in the [NeqSimDatabase class](https://github.com/equinor/neqsimsource/blob/master/src/main/java/neqsim/util/database/NeqSimDataBase.java): 
+2. Modifying the connection string in the [NeqSimDatabase class](https://github.com/equinor/neqsimsource/blob/master/src/main/java/neqsim/util/database/NeqSimDataBase.java): 
 
 `neqsim.util.database.NeqSimDataBase.setDataBaseType("mySQL");
 neqsim.util.database.NeqSimDataBase.setConnectionString("jdbc:mysql://tr-w33:3306/neqsimthermodatabase");`
