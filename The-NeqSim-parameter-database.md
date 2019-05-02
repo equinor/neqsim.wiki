@@ -1,10 +1,10 @@
 NeqSim gets is model parameters (such as Tc, Pc, acentric factor, kij, etc.) from a SQL database.
 
-A Java [Derby database](https://github.com/equinor/neqsimsource/tree/master/src/main/resources/data) is embedded in the source code distribution, and is the default database used by NeqSim. The parameter database is accessed via the [NeqSimDatabase class](https://github.com/equinor/neqsimsource/blob/master/src/main/java/neqsim/util/database/NeqSimDataBase.java). 
+A Java [Derby database](https://github.com/equinor/neqsim/tree/master/src/main/resources/data/neqsimthermodatabase) is embedded in the source code distribution, and is the default parameter database used by NeqSim. The acess to the parameter database is done in the [NeqSimDatabase class](https://github.com/equinor/neqsimsource/blob/master/src/main/java/neqsim/util/database/NeqSimDataBase.java). 
 
-The user can create a new and change the database used by NeqSim in two steps: 
+A new parameter databases can be connected and used by inserting required tables, and setting the JDBC connection in the NeqSimDatabase.class. A simple way to create a new parameter database used by NeqSim is: 
 
-1. Create a new paramter database using the SQL script, 
+1. Create a new paramter database using the SQL script (creates a copy of the embedded Derby database) 
 
 2. Modifying the connection string in the [NeqSimDatabase class](https://github.com/equinor/neqsimsource/blob/master/src/main/java/neqsim/util/database/NeqSimDataBase.java): 
 
@@ -12,6 +12,6 @@ The user can create a new and change the database used by NeqSim in two steps:
 neqsim.util.database.NeqSimDataBase.setConnectionString("jdbc:mysql://tr-w33:3306/neqsimthermodatabase");`
 
 
-The most important tables in the parameter database is the COMP table with the pure component parameters and the INTER table with binary interaction coefficients. A new parameter databases can be connected and used by inserting required tables, and setting the JDBC connection in the NeqSimDatabase.class.
+The most important tables in the parameter database is the COMP table with the pure component parameters and the INTER table with binary interaction coefficients.
 
 
