@@ -1,6 +1,6 @@
 NeqSim reads the model parameters (such as Tc, Pc, acentric factor, kij, etc.) from a SQL database via a JDBC connection.
 
-A Java [Derby database](https://github.com/equinor/neqsim/tree/master/src/main/resources/data/neqsimthermodatabase) is embedded in the source code distribution, and is the default parameter database used by NeqSim. The acess to the parameter database is done in the [NeqSimDatabase class](https://github.com/equinor/neqsimsource/blob/master/src/main/java/neqsim/util/database/NeqSimDataBase.java). 
+A Java [Derby database](https://github.com/equinor/neqsim/tree/master/src/main/resources/data/neqsimthermodatabase) is embedded in the source code distribution, and is the default parameter database used by NeqSim. The acess to the parameter database is controlled via the [NeqSimDatabase class](https://github.com/equinor/neqsimsource/blob/master/src/main/java/neqsim/util/database/NeqSimDataBase.java). 
 
 A new parameter databases can be used by inserting required tables, and setting the JDBC connection in the NeqSimDatabase.class. A simple way to create a new parameter database used by NeqSim is: 
 
