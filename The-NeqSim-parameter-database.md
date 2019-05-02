@@ -4,7 +4,7 @@ A Java [Derby database](https://github.com/equinor/neqsim/tree/master/src/main/r
 
 A new parameter databases can be used by inserting required tables, and setting the JDBC connection in the NeqSimDatabase.class. A simple way to create a new parameter database used by NeqSim is: 
 
-1. Create a new paramter database using the [SQL script] (https://github.com/equinor/neqsim/releases/tag/v1.0) (creates a copy of the embedded Derby database) 
+1. Create a new paramter database using the [SQL script] (https://github.com/equinor/neqsim/releases/tag/v1.0) (creates a copy of the embedded Derby database and populates it with the default parameters) 
 
 2. Modifying the connection string in the [NeqSimDatabase class](https://github.com/equinor/neqsimsource/blob/master/src/main/java/neqsim/util/database/NeqSimDataBase.java): 
 
