@@ -6,7 +6,7 @@ A new parameter databases can be used by inserting required tables, and setting 
 
 1. Create a new paramter database using the [SQL script](https://github.com/equinor/neqsim/releases/tag/v1.0) (creates a copy of the embedded Derby database and populates it with the default parameters) 
 
-2. Modifying the connection string in the [NeqSimDatabase class](https://github.com/equinor/neqsimsource/blob/master/src/main/java/neqsim/util/database/NeqSimDataBase.java): 
+2. Modify the connection string in the [NeqSimDatabase class](https://github.com/equinor/neqsimsource/blob/master/src/main/java/neqsim/util/database/NeqSimDataBase.java): 
 
 `neqsim.util.database.NeqSimDataBase.setDataBaseType("mySQL");
 neqsim.util.database.NeqSimDataBase.setConnectionString("jdbc:mysql://tr-w33:3306/neqsimthermodatabase");`
