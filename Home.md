@@ -21,5 +21,6 @@ NeqSim is built upon a number of modules. Examples of these modules are:
 6. Statistics/parameter fitting routines
 7. Process simulation routines
 
-
+Related projects:
+[NeqSim Python/Colab](https://github.com/EvenSol/NeqSim-Colab)
 
