@@ -16,5 +16,5 @@ The database contains all parameters needed for doing simulations with NeqSim da
 
 The NeqSim database parameter can be viewed or edited in a jdbc database viewer. The databases eiditor in the [Eclipse IDE](https://www.eclipse.org/) is typically set to view or edit the NeqSim database (the database must be extracted from the NeqSim jar library to the local disk before editing).
 
-
+![Viewing and editing parameters in Eclipse ](https://github.com/equinor/neqsim/blob/master/docs/wiki/databaseconfigeclipse.PNG)
 
