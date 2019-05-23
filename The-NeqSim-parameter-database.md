@@ -14,4 +14,7 @@ neqsim.util.database.NeqSimDataBase.setConnectionString("jdbc:mysql://tr-w33:330
 
 The database contains all parameters needed for doing simulations with NeqSim database. Examples of tables in the database are the COMP table with the pure component parameters (TC, PC, acentric factor) and the INTER table with binary interaction coefficients (kij).
 
+The NeqSim database parameter can be viewed or edited in a jdbc database viewer. The databases eiditor in the [Eclipse IDE](https://www.eclipse.org/) is typically set to view or edit the NeqSim database (the database must be extracted from the NeqSim jar library to the local disk before editing).
+
+
 
