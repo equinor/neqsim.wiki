@@ -13,3 +13,7 @@ The mixing rule is set using:
 > testSystem.setMixingRule("classic");
 
 Classic means using temperature independent kij interaction parameters. By setting the mixing rule to "no" - all kij are set to zero.
+
+
+Methods available after creating a fluid can be see in the [fluid, phase and component interfaces](
+https://github.com/equinor/neqsim/wiki/Methods-for-a-fluid,-phase-and-component)
