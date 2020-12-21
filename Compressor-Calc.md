@@ -42,3 +42,5 @@ A compressor curve can be set using the commands:
 
 `compressor.getCompressorChart().setCurves(chartConditions, speed, flow, head, polyEff);`
 
+See: https://github.com/equinor/neqsim/blob/master/src/main/java/neqsim/processSimulation/processEquipment/compressor/CompressorChart.java
+
