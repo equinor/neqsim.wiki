@@ -44,3 +44,9 @@ A compressor curve can be set using the commands:
 
 See: https://github.com/equinor/neqsim/blob/master/src/main/java/neqsim/processSimulation/processEquipment/compressor/CompressorChart.java
 
+
+
+## Mathematics of compressor calculations using compressor curves
+NeqSim will calculate reduced head and efficiency curves based on the functions:
+
+<img src="https://latex.codecogs.com/svg.latex?\Large&space;x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}" title="\Large x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}" />
