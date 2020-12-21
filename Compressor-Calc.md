@@ -52,3 +52,5 @@ NeqSim will calculate reduced head and efficiency curves based on the functions:
 <p><img src="https://latex.codecogs.com/svg.latex?\Large&space;flow_r=\frac{flow}{speed}"/></p>
 <p><img src="https://latex.codecogs.com/svg.latex?\Large&space;head_r=\frac{head}{speed^2}"/></p>
 <p><img src="https://latex.codecogs.com/svg.latex?\Large&space;polyeff_r=polyeff"/></p>
+
+See: https://en.wikipedia.org/wiki/Compressor_characteristic
