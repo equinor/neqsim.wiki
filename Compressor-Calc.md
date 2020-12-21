@@ -54,3 +54,6 @@ NeqSim will calculate reduced head and efficiency curves based on the functions:
 <p><img src="https://latex.codecogs.com/svg.latex?\Large&space;polyeff_r=polyeff"/></p>
 
 See: https://en.wikipedia.org/wiki/Compressor_characteristic
+
+
+A second order polynomial is fitted to the reduced curves. This reduced polynomial is used to obtain head and efficiency for any speed and flow combination.
