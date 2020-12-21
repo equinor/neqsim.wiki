@@ -49,4 +49,8 @@ See: https://github.com/equinor/neqsim/blob/master/src/main/java/neqsim/processS
 ## Mathematics of compressor calculations using compressor curves
 NeqSim will calculate reduced head and efficiency curves based on the functions:
 
+<img src="https://latex.codecogs.com/svg.latex?\Large&space;flow_r=\frac{flow}{speed}"/>
+
 <img src="https://latex.codecogs.com/svg.latex?\Large&space;head_r=\frac{head}{speed^2}"/>
+
+<img src="https://latex.codecogs.com/svg.latex?\Large&space;polyeff_r=polyeff"/>
