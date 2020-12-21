@@ -4,7 +4,7 @@ Compressor calculations can be done in a number of ways. The default calculation
 `compressor.setUsePolytropicCalc(true);`
 
 ## Compressor calculations using compressor curves
-A compressor curve can be set using the command, where  
+A compressor curve can be set using the commands:
 
 `double[] chartConditions = new double[] { 0.3, 1.0, 1.0, 1.0 }; `
 
