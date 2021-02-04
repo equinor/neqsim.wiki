@@ -18,3 +18,6 @@ The NeqSim database parameter can be viewed or edited in a jdbc database viewer.
 
 ![Viewing and editing parameters in Eclipse ](https://github.com/equinor/neqsim/blob/master/docs/wiki/databaseconfigeclipse.PNG)
 
+
+Pure component names in embedded neqsim database:
+https://github.com/equinor/neqsim/blob/master/src/main/resources/neqsim_component_names.txt
