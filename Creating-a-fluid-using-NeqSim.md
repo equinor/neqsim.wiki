@@ -17,3 +17,7 @@ Classic means using temperature independent kij interaction parameters. By setti
 
 Methods available after creating a fluid can be see in the [fluid, phase and component interfaces](
 https://github.com/equinor/neqsim/wiki/Methods-for-a-fluid,-phase-and-component)
+
+
+Pure component names in embedded neqsim database:
+https://github.com/equinor/neqsim/blob/master/src/main/resources/neqsim_component_names.txt
