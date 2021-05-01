@@ -6,3 +6,7 @@ A thermodynamc model is added to NeqSim by adding three classes:
 
 An example of this is the SRK-EoS, which is implemented by adding the classes:
 [SystemSrkEos](https://github.com/equinor/neqsimsource/blob/master/src/main/java/neqsim/thermo/system/SystemSrkEos.java), [PhaseSrkEos](https://github.com/equinor/neqsimsource/blob/master/src/main/java/neqsim/thermo/phase/PhaseSrkEos.java)and [ComponentSrk](https://github.com/equinor/neqsimsource/blob/master/src/main/java/neqsim/thermo/component/ComponentSrk.java)
+
+The implementation of a Equation of State is based on Michelsen F-functions - and is described in this thesis:
+https://ntnuopen.ntnu.no/ntnu-xmlui/handle/11250/231326
+
