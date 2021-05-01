@@ -35,7 +35,7 @@ PR-EoS: [SystemPrEos](https://github.com/equinor/neqsim/blob/master/src/main/jav
 CPA-EoS: [SystemSrkCPAs](https://github.com/equinor/neqsim/blob/master/src/main/java/neqsim/thermo/system/SystemSrkCPAs.java)
 UMR-PRU-EoS: [UMRPRUMCEos](https://github.com/equinor/neqsim/blob/master/src/main/java/neqsim/thermo/system/SystemUMRPRUMCEos.java)
 
-#Mixing Rules
+# Mixing Rules
 A number of mixing rules have been implemented. In general you can use any mixing rule with any model. THat means after specifying the model, the mixing rule have to be specified. If no mixing rule is specified, the default mixing rule will typical be the classic mixing rule with zero kij. THe mixing rules are implemented in the the classes found [here](https://github.com/equinor/neqsim/tree/master/src/main/java/neqsim/thermo/mixingRule).
 
 The most used mixing rules are:
