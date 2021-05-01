@@ -2,7 +2,7 @@
 2. [Getting started as a NeqSim developer](https://github.com/equinor/neqsim/wiki/Getting-started-as-a-NeqSim-developer)
 3. [The NeqSim parameter database](https://github.com/equinor/neqsimsource/wiki/The-NeqSim-parameter-database)
 4. [Example of setting up a fluid and running simple flash calculations](https://github.com/equinor/neqsimsource/wiki/Example-of-setting-up-a-fluid-and-running-simple-flash-calculations)
-5. [Creating a fluid using NeqSim](https://github.com/equinor/neqsimsource/wiki/Creating-a-fluid-using-NeqSim)
+5. [Creating a fluid using and select thermodynamic model and mixing rule](https://github.com/equinor/neqsim/wiki/Create-a-fluid-and-select-Equation-of-State-and-Mixing-Rule)
 6. [Flash calculations and phase envelope calculations using NeqSim](https://github.com/equinor/neqsimsource/wiki/Flash-calculations-and-phase-envelope-calculations-using-NeqSim)
 7. [Calculation of thermodynamic and physical properties using NeqSim](https://github.com/equinor/neqsimsource/wiki/Calculation-of-thermodynamic-and-physical-properties-using-NeqSim)
 8. [Oil Characterization in NeqSim](https://github.com/equinor/neqsimsource/wiki/Oil-Characterization-in-NeqSim)
