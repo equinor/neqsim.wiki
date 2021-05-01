@@ -56,3 +56,88 @@ Reading phase properties:
 >fluid.getPhase(phaseNumber).getPhysicalProperties().getConductivity(); // Phase Thermal Conductivity [W/mK]
 >fluid.getPhase(phaseNumber).getConductivity("W/mK"); // Phase Thermal Conductivity [W/mK]
 
+# Viscosity models
+Examples from https://colab.research.google.com/github/EvenSol/NeqSim-Colab/blob/master/notebooks/thermodynamics/ViscosityOfFluids.ipynb#scrollTo=PzWrasHBWB3X
+
+`method = "friction theory"`
+`fluid1.getPhase('gas').getPhysicalProperties().setViscosityModel(method)`
+`fluid1.initProperties()`
+`print("gas viscosity ", fluid1.getViscosity('cP'), " cP ", " metod: ", method)`
+
+`method = "LBC"`
+`fluid1.getPhase('gas').getPhysicalProperties().setViscosityModel(method)`
+`fluid1.initProperties()`
+`print("gas viscosity ", fluid1.getViscosity('cP'), " cP ", " metod: ", method)`
+
+`method = "PFCT"`
+`fluid1.getPhase('gas').getPhysicalProperties().setViscosityModel(method)`
+`fluid1.initProperties()`
+`print("gas viscosity ", fluid1.getViscosity('cP'), " cP ", " metod: ", method)`
+
+`method = "PFCT-Heavy-Oil"`
+`fluid1.getPhase('gas').getPhysicalProperties().setViscosityModel(method)`
+`fluid1.initProperties()`
+`print("gas viscosity ", fluid1.getViscosity('cP'), " cP ", " metod: ", method)`
+
+`method = "polynom"`
+`fluid1.getPhase('gas').getPhysicalProperties().setViscosityModel(method)`
+`fluid1.initProperties()`
+`print("gas viscosity ", fluid1.getViscosity('cP'), " cP ", " metod: ", method)`
+
+# Thermal Conductivity Models
+See https://colab.research.google.com/github/EvenSol/NeqSim-Colab/blob/master/notebooks/thermodynamics/ThermalConductivityOfFluids.ipynb
+
+`fluid1 = fluid('srk')`
+`fluid1.addComponent('methane', 0.5)`
+`fluid1.addComponent('ethane', 0.5)`
+`fluid1.setTemperature(25.0, 'C')`
+`fluid1.setPressure(42.0, 'bara')`
+`TPflash(fluid1)`
+
+`method = "PFCT"`
+`fluid1.getPhase('gas').getPhysicalProperties().setConductivityModel(method)`
+`fluid1.initProperties()`
+`print("gas thermal conductivity ", fluid1.getThermalConductivity('W/mK'), " W/mK ", " metod: ", method)`
+
+`method = "polynom"`
+`fluid1.getPhase('gas').getPhysicalProperties().setConductivityModel(method)`
+`fluid1.initProperties()`
+`print("gas thermal conductivity ", fluid1.getThermalConductivity('W/mK'), " W/mK ", " metod: ", method)`
+
+`method = "Chung"`
+`fluid1.getPhase('gas').getPhysicalProperties().setConductivityModel(method)`
+`fluid1.initProperties()`
+`print("gas thermal conductivity ", fluid1.getThermalConductivity('W/mK'), " W/mK ", " metod: ", method)`
+
+# Interfacial Tension
+See https://colab.research.google.com/github/EvenSol/NeqSim-Colab/blob/master/notebooks/thermodynamics/interfacialtension.ipynb
+
+fluid1 = fluid('srk')
+fluid1.addComponent('methane', 0.5)
+fluid1.addComponent('n-heptane', 0.5)
+fluid1.setTemperature(25.0, 'C')
+fluid1.setPressure(10.0, 'bara')
+fluid1.setMixingRule('classic')
+TPflash(fluid1)
+
+
+method = "Parachor"
+fluid1.getInterphaseProperties().setInterfacialTensionModel("gas", "oil", method);
+fluid1.initProperties()
+print("Interfacial tension ", fluid1.getInterfacialTension('gas', 'oil'), " N/m ", " metod: ", method)
+
+method = "Linear Gradient Theory"
+fluid1.getInterphaseProperties().setInterfacialTensionModel("gas", "oil", method);
+fluid1.initProperties()
+print("Interfacial tension ", fluid1.getInterfacialTension('gas', 'oil'), " N/m ", " metod: ", method)
+
+method = "Simple Gradient Theory"
+fluid1.getInterphaseProperties().setInterfacialTensionModel("gas", "oil", method);
+fluid1.initProperties()
+print("Interfacial tension ", fluid1.getInterfacialTension('gas', 'oil'), " N/m ", " metod: ", method)
+
+# Adsorption models
+See https://colab.research.google.com/github/EvenSol/NeqSim-Colab/blob/master/notebooks/thermodynamics/Interfacialadsorption.ipynb
+
+# Diffusion Coefficients
+See: https://colab.research.google.com/github/EvenSol/NeqSim-Colab/blob/master/notebooks/thermodynamics/diffusioncoefficients.ipynb
