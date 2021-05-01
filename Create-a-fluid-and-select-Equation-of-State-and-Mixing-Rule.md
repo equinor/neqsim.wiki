@@ -48,3 +48,7 @@ Description  : name : number
 * Classic with temperature dependent kij : 'classic-T' : 8
 * Classic with temperature dependent kij for CPA : 'classic-T-cpa : 9
 * Classic with temperature and composition dependent kij: 'classic-Tx-cpa': 10
+
+
+# Adding new thermdynamic models
+See https://github.com/equinor/neqsim/wiki/Adding-a-thermodynamic-model-in-NeqSim 
