@@ -13,7 +13,7 @@ The mixing rule is set using:
 > testSystem.setMixingRule("classic");
 
 
-Classic means using temperature independent kij interaction parameters. By setting the mixing rule to "no" - all kij are set to zero. Alternatively by specifying the mixing rule number (classic with kij is number 2):
+Classic means using a constant binary (kij) interaction parameter. By setting the mixing rule to "no" - all kij are set to zero. Alternatively by specifying the mixing rule number (classic with kij is number 2):
 
 > testSystem.setMixingRule(2);
 
@@ -25,7 +25,7 @@ Pure component names in embedded neqsim database:
 https://github.com/equinor/neqsim/blob/master/src/main/resources/neqsim_component_names.txt
 
 # Thermodynamic models
-NeqSim implements a number of thermodynamic models. Theese models spans from the traditional equations of state (eg. SRK, PR), but alos more advanced models such as the CPA-EoS and variants of the SAFT model. Traditional GE models such as NRTL, UNIFAC and others are also implemented. The parameters used for all these models are stored in the parameter database. All fluid packages/thermodynamic models implements the SystemInterface (in 
+NeqSim implements a number of thermodynamic models. These models spans from the traditional equations of state (eg. SRK, PR), but also more advanced models such as the CPA-EoS and variants of the SAFT model. Traditional GE models such as NRTL, UNIFAC and others are also implemented. The parameters used for all these models are stored in the parameter database. All fluid packages/thermodynamic models implements the SystemInterface (in 
 [this folder](https://github.com/equinor/neqsim/tree/master/src/main/java/neqsim/thermo/system)).
 
 The most used [Equations of State](https://en.wikipedia.org/wiki/Equation_of_state) are
