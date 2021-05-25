@@ -21,7 +21,7 @@ Alternatve examples of adding a new EoS is:
 A new alpha term of the EoS is added as describer in these examples:
 https://github.com/equinor/neqsim/tree/master/src/main/java/neqsim/thermo/component/atractiveEosTerm
 
-Mixing rules are implemented in t he following classes:
+Mixing rules are implemented in the following classes:
 https://github.com/equinor/neqsim/tree/master/src/main/java/neqsim/thermo/mixingRule
 
 
