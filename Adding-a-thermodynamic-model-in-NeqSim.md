@@ -10,5 +10,5 @@ An example of this is the SRK-EoS, which is implemented by adding the classes:
 The implementation of a Equation of State is based on Michelsen F-functions - and is described in this thesis:
 https://ntnuopen.ntnu.no/ntnu-xmlui/handle/11250/231326
 
-Most F-function implementation details are found in the [PhaseEoS](https://github.com/equinor/neqsim/blob/e9a3afdc0daca1ef9ca814e6821d538f4d275a65/src/main/java/neqsim/thermo/phase/PhaseEos.java#L19) class and the ComponentEoS class.
+Most F-function implementation details are found in the [PhaseEoS](https://github.com/equinor/neqsim/blob/e9a3afdc0daca1ef9ca814e6821d538f4d275a65/src/main/java/neqsim/thermo/phase/PhaseEos.java#L19) class and the [ComponentEoS](https://github.com/equinor/neqsim/blob/e9a3afdc0daca1ef9ca814e6821d538f4d275a65/src/main/java/neqsim/thermo/component/ComponentEos.java#L37) class.
 
