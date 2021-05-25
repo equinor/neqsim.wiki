@@ -15,4 +15,5 @@ Most F-function implementation details are found in the [PhaseEoS](https://githu
 
 Alternatve examples of adding a new EoS is:
 1. The sSAFT-EoS ([system](https://github.com/equinor/neqsim/blob/master/src/main/java/neqsim/thermo/system/SystemPCSAFT.java), [phase](https://github.com/equinor/neqsim/blob/e9a3afdc0daca1ef9ca814e6821d538f4d275a65/src/main/java/neqsim/thermo/phase/PhasePCSAFT.java), [component](https://github.com/equinor/neqsim/blob/master/src/main/java/neqsim/thermo/component/ComponentPCSAFT.java))
+2. UMR-EoS ([system](https://github.com/equinor/neqsim/blob/master/src/main/java/neqsim/thermo/system/SystemUMRPRUMCEos.java), [phase](https://github.com/equinor/neqsim/blob/master/src/main/java/neqsim/thermo/phase/PhaseGEUnifacUMRPRU.java), [component](https://github.com/equinor/neqsim/blob/master/src/main/java/neqsim/thermo/component/ComponentGEUnifacUMRPRU.java))
 
