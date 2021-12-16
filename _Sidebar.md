@@ -13,3 +13,4 @@
 12. [Adding a thermodynamic model in NeqSim](https://github.com/equinor/neqsimsource/wiki/Adding-a-thermodynamic-model-in-NeqSim)
 13. [Adding a viscosity model in NeqSim](https://github.com/equinor/neqsimsource/wiki/Adding-a-viscosity-model-in-NeqSim)
 14. [Adding an unit operation in NeqSim](https://github.com/equinor/neqsimsource/wiki/Adding-an-unit-operation-in-NeqSim)
+15. [How to make a NeqSim API](https://github.com/equinor/neqsim/wiki/How-to-make-a-NeqSim-API)
