@@ -1,4 +1,4 @@
-Examples of reading thermodynamic and physical properties can be seen in [the example](https://github.com/equinor/neqsimsource/blob/master/src/main/java/neqsim/thermo/util/example/TestFlash.java).
+Examples of reading thermodynamic and physical properties can be seen in [the example](https://github.com/equinor/neqsimsource/blob/master/src/test/java/neqsim/thermo/util/example/TestFlash.java).
 
 To calculate thermodynamic properties of a fluid, the init() method needs to be called first:
 
