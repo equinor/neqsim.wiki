@@ -1,4 +1,4 @@
-An example of a celectrolyte calculation in NeqSim is given in [this file](https://github.com/equinor/neqsimsource/blob/master/src/main/java/neqsim/thermo/util/example/ReactiveTPflash.java).
+An example of a celectrolyte calculation in NeqSim is given in [this file](https://github.com/equinor/neqsimsource/blob/master/src/test/java/neqsim/thermo/util/example/ReactiveTPflash.java).
 
 An electrolyte model is selected:
 
