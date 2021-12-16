@@ -1,4 +1,4 @@
-Examples of process simulations using NeqSim are given in [these examples](https://github.com/equinor/neqsimsource/tree/master/src/main/java/neqsim/processSimulation/util/example).
+Examples of process simulations using NeqSim are given in [these examples](https://github.com/equinor/neqsimsource/tree/master/src/test/java/neqsim/processSimulation/util/example).
 
 A stream is created using the stream object:
 
