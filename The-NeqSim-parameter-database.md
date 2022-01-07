@@ -21,3 +21,32 @@ The NeqSim database parameter can be viewed or edited in a jdbc database viewer.
 
 Pure component names in embedded neqsim database:
 https://github.com/equinor/neqsim/blob/master/src/main/resources/neqsim_component_names.txt
+
+
+# Using a MySql database
+Include MySql library on classpath by adding the dependency in the pom.xml.
+
+`		<dependency>`
+			`<groupId>mysql</groupId>`
+			`<artifactId>mysql-connector-java</artifactId>`
+			`<version>X.X.X</version>`
+		`</dependency> `
+
+# Using a MS Access database
+Adding the following dependencies in the pom.xml.
+
+`<dependency>`
+			`<groupId>org.xerial</groupId>`
+			`<artifactId>sqlite-jdbc</artifactId>`
+			`<version>3.34.0</version>`
+		`</dependency>`
+		`<dependency>`
+			`<groupId>net.sf.ucanaccess</groupId>`
+			`<artifactId>ucanaccess</artifactId>`
+			`<version>5.0.1</version>`
+		`</dependency>`
+		`<dependency>`
+			`<groupId>io.airlift</groupId>`
+			`<artifactId>units</artifactId>`
+			`<version>1.6</version>`
+		`</dependency>`
