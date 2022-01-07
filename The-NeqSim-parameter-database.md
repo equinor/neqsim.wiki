@@ -33,7 +33,7 @@ Include MySql library on classpath by adding the dependency in the pom.xml.
 		</dependency>
 ```
 # Using a MS Access database
-Adding the following dependencies in the pom.xml.
+Add the following dependencies in the pom.xml.
 ```
                 <dependency>
 			<groupId>org.ojalgo</groupId>
