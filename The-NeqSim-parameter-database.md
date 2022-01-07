@@ -25,13 +25,13 @@ https://github.com/equinor/neqsim/blob/master/src/main/resources/neqsim_componen
 
 # Using a MySql database
 Include MySql library on classpath by adding the dependency in the pom.xml.
-'''
+```
 		<dependency>
 			<groupId>mysql</groupId>
 			<artifactId>mysql-connector-java</artifactId>
 			<version>8.0.27</version>
 		</dependency>
-'''
+```
 # Using a MS Access database
 Adding the following dependencies in the pom.xml.
 
