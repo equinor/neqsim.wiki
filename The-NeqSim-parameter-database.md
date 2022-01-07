@@ -34,19 +34,20 @@ Include MySql library on classpath by adding the dependency in the pom.xml.
 ```
 # Using a MS Access database
 Adding the following dependencies in the pom.xml.
-
-`<dependency>`
-			`<groupId>org.xerial</groupId>`
-			`<artifactId>sqlite-jdbc</artifactId>`
-			`<version>3.34.0</version>`
-		`</dependency>`
-		`<dependency>`
-			`<groupId>net.sf.ucanaccess</groupId>`
-			`<artifactId>ucanaccess</artifactId>`
-			`<version>5.0.1</version>`
-		`</dependency>`
-		`<dependency>`
-			`<groupId>io.airlift</groupId>`
-			`<artifactId>units</artifactId>`
-			`<version>1.6</version>`
-		`</dependency>`
+```
+<dependency>
+			<groupId>org.ojalgo</groupId>
+			<artifactId>ojalgo</artifactId>
+			<version>48.4.2</version>
+		</dependency>
+		<dependency>
+			<groupId>org.xerial</groupId>
+			<artifactId>sqlite-jdbc</artifactId>
+			<version>3.34.0</version>
+		</dependency>
+		<dependency>
+			<groupId>net.sf.ucanaccess</groupId>
+			<artifactId>ucanaccess</artifactId>
+			<version>5.0.1</version>
+		</dependency>
+```
