@@ -14,3 +14,4 @@
 13. [Adding a viscosity model in NeqSim](https://github.com/equinor/neqsimsource/wiki/Adding-a-viscosity-model-in-NeqSim)
 14. [Adding an unit operation in NeqSim](https://github.com/equinor/neqsimsource/wiki/Adding-an-unit-operation-in-NeqSim)
 15. [How to make a NeqSim API](https://github.com/equinor/neqsim/wiki/How-to-make-a-NeqSim-API)
+16. [Create native image using GraalVM](https://github.com/equinor/neqsim/wiki/Create-native-image-using-GraalVM)
