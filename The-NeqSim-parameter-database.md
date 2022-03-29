@@ -1,6 +1,6 @@
 NeqSim reads the model parameters (such as Tc, Pc, acentric factor, kij, etc.) from a SQL database via a JDBC connection.
 
-A Java [Derby database](https://github.com/equinor/neqsim/tree/master/src/main/resources/data/neqsimthermodatabase) is embedded in the source code distribution, and is the default parameter database used by NeqSim. The acess to the parameter database is controlled via the [NeqSimDatabase class](https://github.com/equinor/neqsimsource/blob/master/src/main/java/neqsim/util/database/NeqSimDataBase.java). The parameters in the database can be seen and updated by using database JDBC/visualization tools for Derby (eg. in Eclipse). To access the embedded database: user/pass remote/remote.
+A Java [Derby database](https://github.com/equinor/neqsim/tree/master/src/main/resources/data/neqsimthermodatabase) is embedded in the source code distribution, and is the default parameter database used by NeqSim. The acess to the parameter database is controlled via the [NeqSimDatabase class](https://github.com/equinor/neqsimsource/blob/master/src/main/java/neqsim/util/database/NeqSimDataBase.java).
 
 A new parameter databases can be used by inserting required tables, and setting the JDBC connection in the NeqSimDatabase.class. A simple way to create a new parameter database used by NeqSim is: 
 
@@ -14,7 +14,7 @@ neqsim.util.database.NeqSimDataBase.setConnectionString("jdbc:mysql://tr-w33:330
 
 The database contains all parameters needed for doing simulations with NeqSim database. Examples of tables in the database are the COMP table with the pure component parameters (TC, PC, acentric factor) and the INTER table with binary interaction coefficients (kij).
 
-The NeqSim database parameter can be viewed or edited in a jdbc database viewer. The databases eiditor in the [Eclipse IDE](https://www.eclipse.org/) is typically set to view or edit the NeqSim database (the database must be extracted from the NeqSim jar library to the local disk before editing).
+The NeqSim database parameter can be viewed or edited in a jdbc database viewer. The databases editor in the [Eclipse IDE](https://www.eclipse.org/) is typically set to view or edit the NeqSim database (the database must be extracted from the NeqSim jar library to the local disk before editing). To access the embedded database: user/pass remote/remote.
 
 ![Viewing and editing parameters in Eclipse ](https://github.com/equinor/neqsim/blob/master/docs/wiki/databaseconfigeclipse.PNG)
 
