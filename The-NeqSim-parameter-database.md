@@ -51,3 +51,9 @@ Add the following dependencies in the pom.xml.
 			<version>5.0.1</version>
 		</dependency>
 ```
+Add the following to the NeqSimDataBase.java for the correct path to the database.
+```
+static String dataBaseType = "MSAccessUCanAccess";
+  public static String connectionString =
+      "jdbc:ucanaccess:///workspaces/neqsim/NewDataBase/NeqSimDatabase.mdb;memory=true";
+```
