@@ -60,3 +60,9 @@ static String dataBaseType = "MSAccessUCanAccess";
   public static String connectionString =
       "jdbc:ucanaccess:///workspaces/neqsim/NewDataBase/NeqSimDatabase.mdb;memory=true";
 ```
+or alternatively in your program
+```
+`neqsim.util.database.NeqSimDataBase.setDataBaseType("MSAccessUCanAccess");
+neqsim.util.database.NeqSimDataBase.setConnectionString("jdbc:ucanaccess:///workspaces/neqsim/NewDataBase/NeqSimDatabase.mdb;memory=true");`
+```
+where workspaces/neqsim/NewDataBase/NeqSimDatabase.mdb is the local path to the MS Access database file.
