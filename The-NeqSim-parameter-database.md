@@ -33,6 +33,9 @@ Include MySql library on classpath by adding the dependency in the pom.xml.
 		</dependency>
 ```
 # Using a MS Access database
+The NeqSim parameter database in MS Access format is downloadable from this link:
+https://github.com/equinor/neqsim/blob/master/docs/wiki/NeqSimDatabase.mdb
+
 Add the following dependencies in the pom.xml.
 ```
                 <dependency>
