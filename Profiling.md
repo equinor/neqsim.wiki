@@ -1,6 +1,6 @@
 Profiling is important for removing memory and CPU bottlenecks. 
 
-The GraalVM includes a java profiler (jvisualvm). Profiling can be done by running the tests.
+The [GraalVM](https://www.graalvm.org/) includes a java profiler (jvisualvm). Profiling can be done by running the tests.
 
 ![image](https://user-images.githubusercontent.com/41290109/213939508-e41a793c-43dd-4df3-8cae-1cd4101a9f81.png)
 
