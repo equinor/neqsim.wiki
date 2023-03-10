@@ -28,6 +28,13 @@ The cubic-plus-association (CPA) equation of state combines the Soave–Redlich�
 
 $$ P = \frac{RT}{(V - b)} - \frac{a}{V (V + b)} + \frac{RT}{V} \rho \sum_{A} \left[ \frac{1}{X^\text{A}} - \frac{1}{2} \right] \frac{\partial X^\text{A}}{\partial \rho} $$
 
+where
+$$\alpha = \left(1 + (0.480 + 1.574\,\omega - 0.176\,\omega^2) (1-\sqrt{T_r})\right)^2$$
+$$ a = \frac{1}{9(\sqrt[3]{2}-1)}\, \frac{R^2\, {T_c}^2}{P_c} = 0.42748\, \frac{R^2\, {T_c}^2}{P_c}$$
+$$b = \frac{\sqrt[3]{2}-1}{3}\, \frac{R\, T_c}{P_c} = 0.08664\, \frac{R\, T_c}{P_c}$$
+''T''<sub>''r''</sub> is the [[reduced temperature]] of the compound, and
+''ω'' is the [[acentric factor]]
+
 ![image](https://user-images.githubusercontent.com/41290109/224234888-b6bbbd8a-2148-4e62-a465-382f358ae233.png)
 
 where V is the molar volume, XAi is the fraction of A-sites of molecule i that are not bonded with other active sites, and xi is the mole fraction of component i. The letters i and j are used to index the molecules, whereas the letters A and B indicate the bonding sites on a given molecule.
