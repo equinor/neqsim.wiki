@@ -30,10 +30,9 @@ $$ P = \frac{RT}{(V - b)} - \frac{a}{V (V + b)} + \frac{RT}{V} \rho \sum_{A} \le
 
 where
 $$\alpha = \left(1 + (0.480 + 1.574\,\omega - 0.176\,\omega^2) (1-\sqrt{T_r})\right)^2$$
-$$ a = \frac{1}{9(\sqrt[3]{2}-1)}\, \frac{R^2\, {T_c}^2}{P_c} = 0.42748\, \frac{R^2\, {T_c}^2}{P_c}$$
+$$a = \frac{1}{9(\sqrt[3]{2}-1)}\, \frac{R^2\, {T_c}^2}{P_c} = 0.42748\, \frac{R^2\, {T_c}^2}{P_c}$$
 $$b = \frac{\sqrt[3]{2}-1}{3}\, \frac{R\, T_c}{P_c} = 0.08664\, \frac{R\, T_c}{P_c}$$
-''T''<sub>''r''</sub> is the [[reduced temperature]] of the compound, and
-''ω'' is the [[acentric factor]]
+
 
 ![image](https://user-images.githubusercontent.com/41290109/224234888-b6bbbd8a-2148-4e62-a465-382f358ae233.png)
 
