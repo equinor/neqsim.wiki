@@ -71,7 +71,8 @@ where $c$ is an additional fluid component parameter that translates the molar v
 
 The binary interaction parameters and mixing rules are composition dependent and temperature dependent. There is one symmetric parameter Aij , and one a-symmetric parameter, Bij
 
-![Uploading image.png…]()
+![image](https://user-images.githubusercontent.com/41290109/224240179-12304509-0d05-45df-9581-e47b2c6a3325.png)
+
 
 ## Parameters in the sCPA-SRK-EoS-statoil
 ....
