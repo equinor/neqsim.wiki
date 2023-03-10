@@ -28,6 +28,9 @@ The cubic-plus-association (CPA) equation of state combines the Soaveâ€“Redlichâ
 
 $$ P = \frac{RT}{(V - b)} - \frac{a}{V (V + b)} + \frac{RT}{V} \rho \sum_{A} \left[ \frac{1}{X^\text{A}} - \frac{1}{2} \right] \frac{\partial X^\text{A}}{\partial \rho} $$
 
+![image](https://user-images.githubusercontent.com/41290109/224234888-b6bbbd8a-2148-4e62-a465-382f358ae233.png)
+
+
 # The sCPA-SRK-EoS-statoil
 
 
