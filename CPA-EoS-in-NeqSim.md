@@ -69,6 +69,8 @@ where $c$ is an additional fluid component parameter that translates the molar v
 
 ![image](https://user-images.githubusercontent.com/41290109/224239292-3a60f48d-c22b-4bae-b180-d42f00fc9a16.png)
 
+For components with a given Peneloux value different from 0, the volcorr is calculated based on the formula below.
+
 The binary interaction parameters and mixing rules are composition dependent and temperature dependent. There is one symmetric parameter Aij , and one a-symmetric parameter, Bij
 
 ![image](https://user-images.githubusercontent.com/41290109/224240179-12304509-0d05-45df-9581-e47b2c6a3325.png)
