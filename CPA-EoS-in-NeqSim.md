@@ -40,5 +40,8 @@ where εAiBj and βAiBj are the association energy and volume of interaction bet
 
 # The sCPA-SRK-EoS-statoil
 
+## Parameters in the sCPA-SRK-EoS-statoil
+...
+
 
 
