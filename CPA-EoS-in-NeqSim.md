@@ -45,7 +45,12 @@ The Radial Distribution Function is given as (for the sCPA EoS)
 # The sCPA-SRK-EoS-statoil
 
 ## Parameters in the sCPA-SRK-EoS-statoil
-...
+To improve the flexibility and accuracy of the sCPA-EoS, some modifications have been done to the model:
+
+* Mathias Copeman term for the alpha function
+* Volume correction for liquid density
+* Composition and temperature dependent mixing rule 
+
 
 
 
