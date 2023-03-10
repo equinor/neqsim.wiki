@@ -47,10 +47,10 @@ The Radial Distribution Function is given as (for the sCPA EoS)
 ## Parameters in the sCPA-SRK-EoS-statoil
 To improve the flexibility and accuracy of the sCPA-EoS, some modifications have been done to the model:
 
-* Mathias Copeman term for the alpha function
+* Mathias–Copeman term for the alpha function
 * Volume correction for liquid density
 * Composition and temperature dependent mixing rule 
 
-The original α-function has been replaced by the function of Mathias–Copeman:<ref>Mathias P. M., Copeman T. W., “Extension of the Peng-Robinson Equation of State to Complex Mixtures: Evaluation of the Various Forms of the Local Composition Concept”, Fluid Phase Equilib., 13, 91–108, 1983. {{ISSN|0378-3812}}, {{doi|10.1016/0378-3812(83)80084-3}}.</ref>
+The original α-function has been replaced by the function of Mathias–Copeman.
 
-
+$$ \alpha(T_r) = \left[1 + c_1 \left(1 - \sqrt{T_r}\right) + c_2 \left(1 - \sqrt{T_r}\right)^2 + c_3 \left(1 - \sqrt{T_r}\right)^3 \right]^2. $$
