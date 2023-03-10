@@ -26,17 +26,4 @@ A dataframe with the results of the calculations will be displayed.
 # The CPAs-SRK-EoS-statoil
 
 
-<body>
-<!--StartFragment-->
-
-CPAs-SRK-EOS-statoil
---
-
-
-<br class="Apple-interchange-newline"><!--EndFragment-->
-</body>
-</html>
-
-
-
 
