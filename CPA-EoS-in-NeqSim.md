@@ -75,7 +75,37 @@ The binary interaction parameters and mixing rules are composition dependent and
 
 
 ## Parameters in the sCPA-SRK-EoS-statoil
-....
+
+
+* Mathias Copeman Parameters
+To improve vapour pressure predictions for TEG, the folloing C1, C2 and C3 have been used.
+C1: 0.903477158616734
+C2: 1.514853438
+C3: -1.86430399826
+
+* Volume correction parameters
+![image](https://user-images.githubusercontent.com/41290109/224241266-c7ff6bf0-88e1-48a5-9a92-a73a00a0fc8b.png)
+
+![image](https://user-images.githubusercontent.com/41290109/224241323-61480707-3882-46ba-9206-0552f04943fa.png)
+
+
+* Mixing Rule parameters
+![image](https://user-images.githubusercontent.com/41290109/224241453-14ffdfcd-e4eb-4d80-9c62-b5d75ca7ac15.png)
+
+![image](https://user-images.githubusercontent.com/41290109/224241544-eecc417b-20cc-499d-b1ca-b8832d17d73a.png)
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
