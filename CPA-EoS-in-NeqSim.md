@@ -101,7 +101,8 @@ For components with a given RacketZ different from 0 (some polar components), th
 ![image](https://user-images.githubusercontent.com/41290109/224241544-eecc417b-20cc-499d-b1ca-b8832d17d73a.png)
 
 
-Se [Excel sheet with all parameters](https://github.com/equinor/neqsim/blob/master/docs/wiki/CPA-parameters.xlsm).
+Se [Excel sheet and Access database with all parameters](https://github.com/equinor/neqsim/tree/master/docs/wiki).
+
 
 
 
