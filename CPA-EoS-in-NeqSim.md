@@ -60,3 +60,9 @@ To improve the flexibility and accuracy of the sCPA-EoS, some modifications have
 The original α-function has been replaced by the function of Mathias–Copeman.
 
 $$ \alpha(T_r) = \left[1 + c_1 \left(1 - \sqrt{T_r}\right) + c_2 \left(1 - \sqrt{T_r}\right)^2 + c_3 \left(1 - \sqrt{T_r}\right)^3 \right]^2. $$
+
+Peneloux proposed a simple correction for this by introducing a volume translation
+
+$$V_{\text{m},\text{SRK}} = V_\text{m} + c$$
+
+where $c$ is an additional fluid component parameter that translates the molar volume slightly. 
