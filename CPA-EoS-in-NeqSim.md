@@ -30,6 +30,7 @@ $$ P = \frac{RT}{(V - b)} - \frac{a}{V (V + b)} + \frac{RT}{V} \rho \sum_{A} \le
 
 ![image](https://user-images.githubusercontent.com/41290109/224234888-b6bbbd8a-2148-4e62-a465-382f358ae233.png)
 
+where V is the molar volume, XAi is the fraction of A-sites of molecule i that are not bonded with other active sites, and xi is the mole fraction of component i. The letters i and j are used to index the molecules, whereas the letters A and B indicate the bonding sites on a given molecule.
 
 # The sCPA-SRK-EoS-statoil
 
