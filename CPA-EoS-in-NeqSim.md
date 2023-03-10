@@ -38,6 +38,10 @@ The term ΔAiBj, which is the association (binding) strength between site A on m
 
 where εAiBj and βAiBj are the association energy and volume of interaction between site A of molecule i and site B of molecule j, respectively, and g(Vm)ref is the contact value of the radial distribution function for the reference fluid (i.e., a fluid of hard spheres, meaning that only repulsive forces are present).
 
+The Radial Distribution Function is given as (for the sCPA EoS)
+
+![image](https://user-images.githubusercontent.com/41290109/224235672-6f571933-676e-413e-a083-ad904f75ecd6.png)
+
 # The sCPA-SRK-EoS-statoil
 
 ## Parameters in the sCPA-SRK-EoS-statoil
