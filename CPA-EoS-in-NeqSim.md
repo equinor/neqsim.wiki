@@ -32,6 +32,12 @@ $$ P = \frac{RT}{(V - b)} - \frac{a}{V (V + b)} + \frac{RT}{V} \rho \sum_{A} \le
 
 where V is the molar volume, XAi is the fraction of A-sites of molecule i that are not bonded with other active sites, and xi is the mole fraction of component i. The letters i and j are used to index the molecules, whereas the letters A and B indicate the bonding sites on a given molecule.
 
+The term ΔAiBj, which is the association (binding) strength between site A on molecule i and site B on molecule j is given by
+
+![image](https://user-images.githubusercontent.com/41290109/224235250-a6991478-31cd-4991-8ac4-ef4900aa1da2.png)
+
+where εAiBj and βAiBj are the association energy and volume of interaction between site A of molecule i and site B of molecule j, respectively, and g(Vm)ref is the contact value of the radial distribution function for the reference fluid (i.e., a fluid of hard spheres, meaning that only repulsive forces are present).
+
 # The sCPA-SRK-EoS-statoil
 
 
