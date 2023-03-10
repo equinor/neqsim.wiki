@@ -65,4 +65,14 @@ Peneloux proposed a simple correction for this by introducing a volume translati
 
 $$V_{\text{m},\text{SRK}} = V_\text{m} + c$$
 
-where $c$ is an additional fluid component parameter that translates the molar volume slightly. 
+where $c$ is an additional fluid component parameter that translates the molar volume slightly.
+
+![image](https://user-images.githubusercontent.com/41290109/224239292-3a60f48d-c22b-4bae-b180-d42f00fc9a16.png)
+
+The binary interaction parameters and mixing rules are composition dependent and temperature dependent. There is one symmetric parameter Aij , and one a-symmetric parameter, Bij
+
+![image](https://user-images.githubusercontent.com/41290109/224239727-6209c965-42ab-4d86-88d2-27e4ff6f875c.png)
+
+
+
+
