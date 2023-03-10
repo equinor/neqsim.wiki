@@ -78,10 +78,15 @@ The binary interaction parameters and mixing rules are composition dependent and
 
 
 * Mathias Copeman Parameters
+
 To improve vapour pressure predictions for TEG, the folloing C1, C2 and C3 have been used.
+
 C1: 0.903477158616734
+
 C2: 1.514853438
+
 C3: -1.86430399826
+
 
 * Volume correction parameters
 ![image](https://user-images.githubusercontent.com/41290109/224241266-c7ff6bf0-88e1-48a5-9a92-a73a00a0fc8b.png)
