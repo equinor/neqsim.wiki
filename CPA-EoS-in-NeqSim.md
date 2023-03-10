@@ -19,4 +19,24 @@ TPflash(system)
 dataFrame(system)
 ```
 
+A dataframe with the results of the calculations will be displayed.
+
 ![image](https://user-images.githubusercontent.com/41290109/224233470-2a056069-0dc8-4ca5-bf86-d5ef4219964a.png)
+
+# The CPAs-SRK-EoS-statoil
+
+
+<body>
+<!--StartFragment-->
+
+CPAs-SRK-EOS-statoil
+--
+
+
+<br class="Apple-interchange-newline"><!--EndFragment-->
+</body>
+</html>
+
+
+
+
