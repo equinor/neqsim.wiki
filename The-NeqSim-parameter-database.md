@@ -1,10 +1,10 @@
 NeqSim reads the model parameters (such as Tc, Pc, acentric factor, kij, etc.) from a SQL database via a JDBC connection.
 
-By default H2 is used as the data base engine (from version 2.4.4 of neqsim).
+By default H2 is used as the data base engine (from version 2.4.4 of neqsim) by creating an in memory database when neqsim is initiated.
 
 A Java [H2 database](https://github.com/equinor/neqsim/tree/master/src/main/resources/data/neqsimthermodatabase) is embedded in the source code distribution, and is the default parameter database used by NeqSim. The access to the parameter database is controlled via the [NeqSimDatabase class](https://github.com/equinor/neqsimsource/blob/master/src/main/java/neqsim/util/database/NeqSimDataBase.java).
 
-The parameter tables used by H2 is stored as [CSV files](https://github.com/equinor/neqsim/tree/master/src/main/resources/data). New components can be seen/added by modifying the COMP.csv file (pure component parameters). Interaction parameters can be seen/added by modifying the INTER.csv file.
+The parameter tables used by H2 is stored as [CSV files](https://github.com/equinor/neqsim/tree/master/src/main/resources/data). New components can be seen/added by modifying the COMP.csv file (pure component parameters). Interaction parameters can be seen/added by modifying the INTER.csv file. Pleas make an issue/pull request if new components should be added or parameters updated.
 
 Alternative parameter databases can be used by inserting required tables, and setting the JDBC connection in the NeqSimDatabase.class. A simple way to create a new parameter database used by NeqSim is: 
 
