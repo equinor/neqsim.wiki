@@ -16,3 +16,4 @@
 15. [How to make a NeqSim API](https://github.com/equinor/neqsim/wiki/How-to-make-a-NeqSim-API)
 16. [Create native image using GraalVM](https://github.com/equinor/neqsim/wiki/Create-native-image-using-GraalVM)
 17. [Profiling calculations](https://github.com/equinor/neqsim/wiki/Profiling)
+18. [Dynamic process simulations](https://github.com/equinor/neqsim/wiki/Dynamic-process-simulation)
