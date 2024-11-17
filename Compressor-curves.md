@@ -265,9 +265,7 @@ This class is part of the `neqsim.process.equipment.compressor` package and exte
 
 
 # Generation of compressor curves
-# CompressorChartGenerator Documentation
-# CompressorChartGenerator Documentation
-
+# CompressorChartGenerator Documentation\
 This class generates compressor charts for a given compressor based on specified options. It supports generating normal curves and alternative curves while ensuring realistic flow, head, and efficiency values.
 
 ---
