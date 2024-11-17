@@ -265,54 +265,64 @@ This class is part of the `neqsim.process.equipment.compressor` package and exte
 
 
 # Generation of compressor curves
+# CompressorChartGenerator Documentation
 
-# Compressor Chart Alternative Map Lookup with Extrapolation
-
-This class handles interpolation and extrapolation for polytropic head and efficiency values based on compressor performance curves. It extends the functionality of the base `CompressorChartAlternativeMapLookup` class.
-
----
-
-## Overview
-
-The `CompressorChartAlternativeMapLookupExtrapolate` class provides:
-
-1. **Interpolation** for values within the range of provided data points.
-2. **Extrapolation** for values outside the data range.
-3. **Support for polytropic head and efficiency calculations** at given flow and speed.
+This class generates compressor charts for a given compressor based on specified options. It supports generating normal curves and alternative curves while ensuring realistic flow, head, and efficiency values.
 
 ---
 
-## Key Methods
+## Methods
 
-### `getClosestRefSpeeds(double speed)`
+### Constructor
 
-**Description:**  
-Finds the closest reference speeds for a given input speed, including handling cases where the speed lies outside the available range.
+#### `CompressorChartGenerator(Compressor inpCompressor)`
+**Description**: Initializes the generator with the given compressor.
 
-- **Input:**
-  - `speed`: The rotational speed of the compressor in RPM.
-- **Output:**
-  - A list of closest reference speeds.
-
-**Algorithm:**  
-1. Sort the available reference speeds.
-2. Identify the two closest speeds (`speed1` and `speed2`) for interpolation.
-3. If the speed lies outside the range, select the closest boundary speed for extrapolation.
+- **Parameter**: 
+  - `inpCompressor`: The compressor object for which charts are generated.
 
 ---
 
-### `getPolytropicHead(double flow, double speed)`
+### `generateCompressorChart(String generationOption)`
 
-**Description:**  
-Calculates the polytropic head for a given flow and speed, using interpolation or extrapolation as needed.
+**Description**: Generates a compressor chart based on the specified generation option.
 
-- **Input:**
-  - `flow`: The flow rate through the compressor (e.g., in cubic meters per second).
-  - `speed`: The rotational speed of the compressor in RPM.
-- **Output:**
-  - Polytropic head at the specified conditions.
+- **Parameter**:
+  - `generationOption`: Specifies the chart type. Use `"normal curves"` for normalized data or other values for alternative curves.
 
-**Equation:**  
-For linear interpolation between two points:
+- **Returns**: A `CompressorChart` object containing the generated curves.
 
+---
+
+### Equations Used
+
+1. **Flow Data**:
+   - For "normal curves":
+     ```
+     Flow[0] = Reference Flow / 1.3
+     Flow[1] = Reference Flow
+     Flow[2] = Reference Flow * (2.5 / 1.3)
+     ```
+   - For other options:
+     ```
+     Flow[0] = Reference Flow * 0.7
+     Flow[1] = Reference Flow
+     Flow[2] = Reference Flow * 1.43
+     ```
+
+2. **Head Data**:
+   - For "normal curves":
+     ```
+     Head[0] = Reference Head * 1.2
+     Head[1] = Reference Head
+     Head[2] = Reference Head * 1.2 * 0.4
+     ```
+   - For other options:
+     ```
+     Head[0] = Reference Head * 1.5
+     Head[1] = Reference Head
+     Head[2] = Reference Head * 0.5
+     ```
+
+3. **Efficiency Data**:
 
