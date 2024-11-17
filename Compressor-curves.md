@@ -65,3 +65,81 @@ The method also fits polynomial functions to represent relationships between the
 
 The `setCurves` method is typically used to set up compressor performance charts, which are critical for analyzing the performance of compressors under different operating conditions. This is useful in both simulation and optimization tasks.
 
+
+
+# Compressor Calculations using interpolation method
+https://github.com/equinor/neqsim/blob/master/src/main/java/neqsim/process/equipment/compressor/CompressorChartAlternativeMapLookup.java
+
+## Method: `getClosestRefSpeeds`
+
+**Description**:  
+Retrieves a list of reference speeds that are closest to the given speed. This method helps in identifying reference speeds for further calculations such as interpolation.
+
+**Parameters**:
+
+- `speed` (`double`): The speed value for which the closest reference speeds are sought.
+
+**Returns**:
+
+- `ArrayList<Double>`: A list containing the closest reference speeds.
+
+### Mathematical Representation:
+
+1. **Sort the Reference Speeds**:  
+   Let the reference speeds be represented by an array `speedArray` of size `n`.  
+   Sort `speedArray` in ascending order.
+
+2. **Check for Exact Match**:  
+   Iterate through the sorted `speedArray` to check if the input `speed` matches any value.  
+   If a match is found, add the speed to the list of closest reference speeds.
+
+3. **Determine the Closest Reference Speeds**:  
+   If no exact match is found, use a method similar to binary search (`bisect_left`) to determine the position `pos` where `speed` would fit in the sorted array.
+
+   - If `pos == 0`, the input speed is lower than the lowest reference speed. The closest reference speed is the first element in `speedArray`.
+   - If `pos == n`, the input speed is higher than the highest reference speed. The closest reference speed is the last element in `speedArray`.
+   - Otherwise, the input speed lies between two reference speeds. The closest reference speeds are the elements at positions `pos - 1` and `pos`.
+
+4. **Add the Closest Speeds to the List**:  
+   Based on the determined position, add the closest reference speeds to the result list.
+
+### Example:
+
+Consider an array of reference speeds: `speedArray = [50, 100, 200, 300, 400]`.
+
+- If `speed = 250`, the method will identify that `speed` lies between `200` and `300`. Thus, the closest reference speeds are `[200, 300]`.
+- If `speed = 100`, the exact match is found, and the closest reference speed is `[100]`.
+- If `speed = 50`, which is below the lowest reference speed, the closest reference speed is `[50]`.
+
+---
+
+## Method: `getPolytropicHead`
+
+**Description**:  
+Calculates the polytropic head for a given flow rate and speed using spline interpolation.
+
+### Mathematical Representation:
+
+1. **Find the Closest Reference Speeds**:  
+   Use `getClosestRefSpeeds` to determine the reference speeds closest to the given speed.
+
+2. **Spline Interpolation**:  
+   For each reference speed, interpolate the polytropic head using spline interpolation.
+
+   **Spline Interpolation Process**:  
+   Given a set of data points `(xi, yi)`, where `xi` represents the flow rate and `yi` represents the polytropic head at that flow rate, spline interpolation is used to create a smooth curve that passes through all the given points.  
+   The interpolation is performed using a piecewise cubic polynomial known as a cubic spline. This ensures that the first and second derivatives are continuous at each of the data points, resulting in a smooth curve.
+
+   **Mathematical Formulation**:  
+   For each interval `[xi, xi+1]`, the cubic spline is represented by a polynomial of the form:  
+   Si(x) = ai + bi * (x - xi) + ci * (x - xi)^2 + di * (x - xi)^3  
+   where `ai`, `bi`, `ci`, and `di` are coefficients determined based on the boundary conditions and continuity requirements of the spline.
+
+3. **Calculate Polytropic Head**:  
+   Use the interpolated values from the spline to determine the polytropic head for the given flow rate at the specific reference speed.
+
+4. **Combine Results**:  
+   Combine the interpolated results from each reference speed to provide a comprehensive polytropic head calculation.
+
+---
+
