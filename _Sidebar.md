@@ -10,6 +10,7 @@
 10. [Electrolytes and NeqSim](https://github.com/equinor/neqsimsource/wiki/Electrolytes-and-NeqSim)
 11. [Process Calculations in NeqSim](https://github.com/equinor/neqsimsource/wiki/Process-Calculations-in-NeqSim)
 * [Compressor calculations](https://github.com/equinor/neqsimsource/wiki/Compressor-Calc)
+* [Compressure curves](https://github.com/equinor/neqsim/wiki/Compressor-curves)
 12. [Adding a thermodynamic model in NeqSim](https://github.com/equinor/neqsimsource/wiki/Adding-a-thermodynamic-model-in-NeqSim)
 13. [Adding a viscosity model in NeqSim](https://github.com/equinor/neqsimsource/wiki/Adding-a-viscosity-model-in-NeqSim)
 14. [Adding an unit operation in NeqSim](https://github.com/equinor/neqsimsource/wiki/Adding-an-unit-operation-in-NeqSim)
