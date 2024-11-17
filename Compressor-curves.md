@@ -1,11 +1,7 @@
 # Compressor Calculations using fan law
 https://github.com/equinor/neqsim/blob/master/src/main/java/neqsim/process/equipment/compressor/CompressorChart.java
-## Overview
-
-# Documentation: setCurves Method
 
 ## Overview
-
 The `setCurves` method initializes the compressor performance curves, including speed, flow, head, and polytropic efficiency. It takes various inputs to initialize internal variables for different performance parameters, normalize them, and calculate reduced values.
 
 The method also fits polynomial functions to represent relationships between the reduced parameters, which are later used for compressor performance analysis.
@@ -33,33 +29,33 @@ The method also fits polynomial functions to represent relationships between the
    
    - **Reduced Flow**:
      
-     $$ Q_{red} = \frac{Q}{N} $$
+     Q_red = Q / N
      
      Where:
-     - \( Q \) is the flow rate at a given speed.
-     - \( N \) is the speed.
+     - Q is the flow rate at a given speed.
+     - N is the speed.
      
    - **Reduced Head**:
      
-     $$ H_{red} = \frac{H}{N^2} $$
+     H_red = H / N^2
      
      Where:
-     - \( H \) is the head at a given speed.
-     - \( N \) is the speed.
+     - H is the head at a given speed.
+     - N is the speed.
      
    - **Fan Law Correction**:
      
-     $$ Q_{fanlaw} = Q \cdot \frac{N}{N_0} $$
+     Q_fanlaw = Q * (N / N_0)
      
      Where:
-     - \( Q_{fanlaw} \) is the flow rate corrected by the fan law.
-     - \( N_0 \) is the reference speed.
+     - Q_fanlaw is the flow rate corrected by the fan law.
+     - N_0 is the reference speed.
 
 4. **Fill Remaining Slots**: If any of the original arrays (`flow`, `head`, `polyEff`) have fewer elements than the maximum length, the remaining slots are filled with default values (e.g., `0`).
 
 5. **Calculate Reference Speed**: The reference speed is calculated as the average of the maximum and minimum speed values.
 
-   $$ N_{ref} = \frac{N_{max} + N_{min}}{2} $$
+   N_ref = (N_max + N_min) / 2
 
 6. **Fit Polynomial Functions**: Polynomial functions are fitted to the reduced head, polytropic efficiency, and fan law correction data using a second-degree polynomial curve fitter (`PolynomialCurveFitter`).
 
