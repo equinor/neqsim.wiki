@@ -142,3 +142,125 @@ Calculates the polytropic head for a given flow rate and speed using spline inte
 
 ---
 
+
+# Compressor Calculations using interpolation and extrapolation method
+# CompressorChartAlternativeMapLookupExtrapolate Class Documentation
+
+This class is part of the `neqsim.process.equipment.compressor` package and extends the `CompressorChartAlternativeMapLookup` class. It provides methods for interpolating or extrapolating compressor data, including polytropic head and efficiency, based on flow and speed. The class also supports determining the closest reference speeds to a given speed.
+
+## Methods
+
+### `getClosestRefSpeeds(double speed)`
+**Description**: Retrieves the closest reference speeds to the given speed from the compressor chart values.
+
+#### Behavior:
+- If the given speed matches a reference speed, the method returns that speed.
+- If the given speed is between two reference speeds, both speeds are returned.
+- If the given speed is outside the range of reference speeds, the closest boundary speed is returned.
+
+#### Parameters:
+- `speed`: The speed to find the closest reference speeds for.
+
+#### Returns:
+- A list of the closest reference speeds.
+
+#### Throws:
+- `IllegalStateException` if no reference speeds are available.
+
+---
+
+### `getPolytropicHead(double flow, double speed)`
+**Description**: Calculates the polytropic head for a given flow and speed by interpolating or extrapolating between reference compressor curves.
+
+#### Parameters:
+- `flow`: Flow rate for which the polytropic head is calculated.
+- `speed`: Operating speed of the compressor.
+
+#### Returns:
+- The polytropic head at the given flow and speed.
+
+#### Formula:
+- For interpolation or extrapolation:
+  Head = Spline(flow)
+  or:
+  Head = Linear Interpolation/Extrapolation using speeds and heads
+
+---
+
+### `getPolytropicEfficiency(double flow, double speed)`
+**Description**: Calculates the polytropic efficiency for a given flow and speed by interpolating or extrapolating between reference compressor curves.
+
+#### Parameters:
+- `flow`: Flow rate for which the efficiency is calculated.
+- `speed`: Operating speed of the compressor.
+
+#### Returns:
+- The polytropic efficiency at the given flow and speed.
+
+#### Throws:
+- `IllegalArgumentException` if no valid reference speeds are found or if the curve data is invalid.
+
+#### Formula:
+- For interpolation or extrapolation:
+  Efficiency = Spline(flow)
+  or:
+  Efficiency = Linear Interpolation/Extrapolation using speeds and efficiencies
+
+---
+
+### `extrapolateOrInterpolate(double flow, double[] flowData, double[] valueData, PolynomialSplineFunction spline)`
+**Description**: Performs extrapolation or interpolation for a given flow based on flow data, value data, and a spline function.
+
+#### Parameters:
+- `flow`: Flow value for extrapolation or interpolation.
+- `flowData`: Array of flow data points.
+- `valueData`: Array of value data points corresponding to `flowData`.
+- `spline`: Polynomial spline function created from `flowData` and `valueData`.
+
+#### Returns:
+- The interpolated or extrapolated value at the given flow.
+
+#### Formula:
+- Below range:
+  Value = Value[0] + Slope * (Flow - Flow[0])
+- Above range:
+  Value = Value[last] + Slope * (Flow - Flow[last])
+
+---
+
+### `extrapolateOrInterpolateSpeed(double speed, double speed1, double speed2, double value1, double value2)`
+**Description**: Performs extrapolation or interpolation based on speed and two reference speeds with corresponding values.
+
+#### Parameters:
+- `speed`: Speed for extrapolation or interpolation.
+- `speed1`, `speed2`: Reference speeds.
+- `value1`, `value2`: Values corresponding to `speed1` and `speed2`.
+
+#### Returns:
+- The interpolated or extrapolated value at the given speed.
+
+#### Formula:
+- Below range:
+  Value = Value1 + Slope * (Speed - Speed1)
+- Above range:
+  Value = Value2 + Slope * (Speed - Speed2)
+
+---
+
+### `linearInterpolate(double x, double x1, double x2, double y1, double y2)`
+**Description**: Performs linear interpolation for a value based on two known points.
+
+#### Parameters:
+- `x`: X-value at which to interpolate.
+- `x1`, `x2`: Known x-values.
+- `y1`, `y2`: Known y-values corresponding to `x1` and `x2`.
+
+#### Returns:
+- The interpolated y-value at the given x.
+
+#### Formula:
+  y = y1 + ((y2 - y1) * (x - x1)) / (x2 - x1)
+
+---
+
+
