@@ -23,7 +23,6 @@ The method also fits polynomial functions to represent relationships between the
 3. **Iterate Through Speed Values**:
    - For each speed, it creates a `CompressorCurve` object representing the compressor's performance at that speed, and adds it to the `chartValues` list.
    - It computes the reduced values (`redflow`, `redhead`, `redpolytropicEfficiency`) by normalizing the original values with respect to speed. These reduced values are used to add data points to curve fitters (`reducedHeadFitter`, `reducedPolytropicEfficiencyFitter`, `fanLawCorrectionFitter`).
-   - A fan law correction is also computed, but a TODO note indicates that the current implementation may require adjustment.
 
    The reduced values are computed using the following equations:
    
