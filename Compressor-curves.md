@@ -264,3 +264,55 @@ This class is part of the `neqsim.process.equipment.compressor` package and exte
 ---
 
 
+# Generation of compressor curves
+
+# Compressor Chart Alternative Map Lookup with Extrapolation
+
+This class handles interpolation and extrapolation for polytropic head and efficiency values based on compressor performance curves. It extends the functionality of the base `CompressorChartAlternativeMapLookup` class.
+
+---
+
+## Overview
+
+The `CompressorChartAlternativeMapLookupExtrapolate` class provides:
+
+1. **Interpolation** for values within the range of provided data points.
+2. **Extrapolation** for values outside the data range.
+3. **Support for polytropic head and efficiency calculations** at given flow and speed.
+
+---
+
+## Key Methods
+
+### `getClosestRefSpeeds(double speed)`
+
+**Description:**  
+Finds the closest reference speeds for a given input speed, including handling cases where the speed lies outside the available range.
+
+- **Input:**
+  - `speed`: The rotational speed of the compressor in RPM.
+- **Output:**
+  - A list of closest reference speeds.
+
+**Algorithm:**  
+1. Sort the available reference speeds.
+2. Identify the two closest speeds (`speed1` and `speed2`) for interpolation.
+3. If the speed lies outside the range, select the closest boundary speed for extrapolation.
+
+---
+
+### `getPolytropicHead(double flow, double speed)`
+
+**Description:**  
+Calculates the polytropic head for a given flow and speed, using interpolation or extrapolation as needed.
+
+- **Input:**
+  - `flow`: The flow rate through the compressor (e.g., in cubic meters per second).
+  - `speed`: The rotational speed of the compressor in RPM.
+- **Output:**
+  - Polytropic head at the specified conditions.
+
+**Equation:**  
+For linear interpolation between two points:
+
+
