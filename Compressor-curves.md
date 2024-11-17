@@ -266,6 +266,7 @@ This class is part of the `neqsim.process.equipment.compressor` package and exte
 
 # Generation of compressor curves
 # CompressorChartGenerator Documentation
+# CompressorChartGenerator Documentation
 
 This class generates compressor charts for a given compressor based on specified options. It supports generating normal curves and alternative curves while ensuring realistic flow, head, and efficiency values.
 
@@ -325,4 +326,53 @@ This class generates compressor charts for a given compressor based on specified
      ```
 
 3. **Efficiency Data**:
+Efficiency[0] = Reference Efficiency * 100.0 * 0.9 Efficiency[1] = Reference Efficiency * 100.0 Efficiency[2] = Reference Efficiency * 100.0 * 0.85
 
+markdown
+Kopier kode
+
+4. **Surge Flow**:
+- For "normal curves":
+  ```
+  Surge Flow Min = Reference Flow * 0.7
+  Surge Flow Ref = Reference Flow / 1.3
+  Surge Flow Max = Reference Flow * 0.9
+  ```
+- For other options:
+  ```
+  Surge Flow Min = Reference Flow * 0.7
+  Surge Flow Ref = Reference Flow * 0.8
+  Surge Flow Max = Reference Flow * 0.9
+  ```
+
+5. **Surge Head**:
+- Calculated using the `getPolytropicHead` method from `CompressorChart`:
+  ```
+  Head[Min] = getPolytropicHead(Min Flow, Min Speed)
+  Head[Ref] = getPolytropicHead(Reference Flow, Reference Speed)
+  Head[Max] = getPolytropicHead(Max Flow, Max Speed)
+  ```
+
+---
+
+## Workflow
+
+1. **Initialize Conditions**:
+- Retrieve reference speed, flow, and head from the compressor.
+- Initialize arrays for flow, head, and efficiency based on the chosen generation option.
+
+2. **Configure Compressor Chart**:
+- Use normalized or alternative data for chart conditions.
+- Set head unit as `"kJ/kg"`.
+
+3. **Generate Surge Curve**:
+- Define surge flow and head values for minimum, reference, and maximum conditions.
+- Create a `SurgeCurve` object and add it to the compressor chart.
+
+---
+
+## Notes
+
+- The flow, head, and efficiency data are normalized or scaled based on the generation option.
+- Surge points are calculated to ensure realistic and accurate compressor performance curves.
+- This implementation adheres to best practices for compressor modeling, supporting both normal and alternative configurations.
