@@ -144,6 +144,9 @@ Calculates the polytropic head for a given flow rate and speed using spline inte
 
 
 # Compressor Calculations using interpolation and extrapolation method
+
+https://github.com/equinor/neqsim/blob/master/src/main/java/neqsim/process/equipment/compressor/CompressorChartAlternativeMapLookupExtrapolate.java
+
 # CompressorChartAlternativeMapLookupExtrapolate Class Documentation
 
 This class is part of the `neqsim.process.equipment.compressor` package and extends the `CompressorChartAlternativeMapLookup` class. It provides methods for interpolating or extrapolating compressor data, including polytropic head and efficiency, based on flow and speed. The class also supports determining the closest reference speeds to a given speed.
