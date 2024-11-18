@@ -268,6 +268,9 @@ This class is part of the `neqsim.process.equipment.compressor` package and exte
 
 
 # Generation of compressor curves
+
+https://github.com/equinor/neqsim/blob/master/src/main/java/neqsim/process/equipment/compressor/CompressorChartGenerator.java
+
 # CompressorChartGenerator Documentation\
 This class generates compressor charts for a given compressor based on specified options. It supports generating normal curves and alternative curves while ensuring realistic flow, head, and efficiency values.
 
