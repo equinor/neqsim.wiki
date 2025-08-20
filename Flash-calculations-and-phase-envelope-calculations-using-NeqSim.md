@@ -1,6 +1,6 @@
-Thermodynamic operations are access via the [ThermodynamicOperations](https://github.com/equinor/neqsimsource/blob/master/src/main/java/neqsim/thermodynamicOperations/ThermodynamicOperations.java) class.
+Thermodynamic operations are access via the [ThermodynamicOperations](https://github.com/equinor/neqsimsource/blob/master/src/main/java/neqsim/thermodynamicoperations/ThermodynamicOperations.java) class.
 
-Examples of thermodynamic operations are TPflash (specified temperature and pressure), PHflash (specified enthalpy and pressure) and phase envelope calculations. Examples of calculations are given [here](https://github.com/equinor/neqsimsource/tree/master/src/test/java/neqsim/thermodynamicOperations/util/example).
+Examples of thermodynamic operations are TPflash (specified temperature and pressure), PHflash (specified enthalpy and pressure) and phase envelope calculations. Examples of calculations are given [here](https://github.com/equinor/neqsimsource/tree/master/src/test/java/neqsim/thermodynamicoperations/util/example).
 
 
 A thermodynamic operations object is created using:
