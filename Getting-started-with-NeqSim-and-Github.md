@@ -6,3 +6,5 @@ An interactive demonstration of how to get started as a NeqSim developer is pres
 
 Also see [NeqSim JavaDoc](https://htmlpreview.github.io/?https://github.com/equinor/neqsimhome/blob/master/javadoc/site/apidocs/index.html).
 
+And also see the [Java tests](https://github.com/equinor/neqsim/tree/master/src/test/java/neqsim) where a lot of the functionality is demosntrated.
+
