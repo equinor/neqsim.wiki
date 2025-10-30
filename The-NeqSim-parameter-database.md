@@ -1,4 +1,5 @@
 NeqSim reads the model parameters (such as Tc, Pc, acentric factor, kij, etc.) from a SQL database via a JDBC connection.
+See discussion: https://github.com/equinor/neqsim/discussions/1587
 
 By default H2 is used as the data base engine (from version 2.4.4 of neqsim) by creating an in memory database when neqsim is initiated.
 
